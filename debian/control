@@ -1,0 +1,26 @@
+Source: expat
+Section: libs
+Priority: optional
+Maintainer: Maxwell <maxwell@blueberrypieos.com>
+Build-Depends: pietoolchain-host (>= 0.3.3), pietoolchain-sdk (>= 0.3.1),
+ cmake:native, ninja-build:native
+Standards-Version: 4.7.4
+Homepage: https://github.com/libexpat/libexpat
+Vcs-Git: https://github.com/blueberrypieos/libexpat.git -b blueberry-pie-os/latest
+Vcs-Browser: https://github.com/blueberrypieos/libexpat
+Rules-Requires-Root: no
+
+Package: libexpat
+Architecture: darwin-arm64
+Depends: libsystem (>= 1356-3)
+Description: XML parser library, with xmlwf
+ Expat's streaming XML parser library and the xmlwf tool for checking
+ whether XML documents are well-formed.
+
+Package: libexpat-dev
+Section: libdevel
+Architecture: darwin-arm64
+Depends: libexpat (= ${binary:Version})
+Description: XML parser library: development files
+ Headers, pkg-config metadata and CMake package files for building
+ programs against Expat.

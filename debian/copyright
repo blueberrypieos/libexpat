@@ -1,0 +1,728 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: Expat
+Upstream-Contact: https://github.com/libexpat/libexpat/issues
+Source: https://github.com/libexpat/libexpat
+ tag R_2_11_0 (commit bbdb35e85b68284cb20ad8876c56e9b80175babb)
+Files-Excluded: *
+Files-Included:
+ COPYING
+ expat/AUTHORS
+ expat/CMakeLists.txt
+ expat/COPYING
+ expat/Changes
+ expat/ConfigureChecks.cmake
+ expat/cmake/expat-config.cmake.in
+ expat/expat.pc.cmake
+ expat/expat_config.h.cmake
+ expat/gennmtab/gennmtab.c
+ expat/lib/ascii.h
+ expat/lib/asciitab.h
+ expat/lib/entities.h
+ expat/lib/expat.h
+ expat/lib/expat_external.h
+ expat/lib/fallthrough.h
+ expat/lib/hash_table.h
+ expat/lib/iasciitab.h
+ expat/lib/internal.h
+ expat/lib/latin1tab.h
+ expat/lib/libexpat.map.in
+ expat/lib/memory_sanitizer.h
+ expat/lib/nametab.h
+ expat/lib/random_arc4random.c
+ expat/lib/random_arc4random.h
+ expat/lib/random_arc4random_buf.c
+ expat/lib/random_arc4random_buf.h
+ expat/lib/random_getentropy.c
+ expat/lib/random_getentropy.h
+ expat/lib/siphash.h
+ expat/lib/utf8tab.h
+ expat/lib/xcs.c
+ expat/lib/xcs.h
+ expat/lib/xmlparse.c
+ expat/lib/xmlrole.c
+ expat/lib/xmlrole.h
+ expat/lib/xmltok.c
+ expat/lib/xmltok.h
+ expat/lib/xmltok_impl.c
+ expat/lib/xmltok_impl.h
+ expat/lib/xmltok_ns.c
+ expat/xmlwf/codepage.c
+ expat/xmlwf/codepage.h
+ expat/xmlwf/filemap.h
+ expat/xmlwf/readfilemap.c
+ expat/xmlwf/xmlfile.c
+ expat/xmlwf/xmlfile.h
+ expat/xmlwf/xmltchar.h
+ expat/xmlwf/xmlwf.c
+
+Files: *
+Copyright: 1998-2000 Thai Open Source Software Center Ltd and Clark Cooper
+ 2001-2025 Expat maintainers
+License: MIT
+
+Files: COPYING
+Copyright: 1998-2000 Thai Open Source Software Center Ltd and Clark Cooper
+ 2001-2026 Expat maintainers
+License: MIT
+
+Files: expat/cmake/expat-config.cmake.in
+Copyright: 2019 Expat development team
+License: MIT
+
+Files: expat/gennmtab/gennmtab.c
+Copyright: 1997-2000 Thai Open Source Software Center Ltd
+ 2000 Clark Cooper <coopercc@users.sourceforge.net>
+ 2002 Fred L. Drake, Jr. <fdrake@users.sourceforge.net>
+ 2016-2026 Sebastian Pipping <sebastian@pipping.org>
+License: MIT
+
+Files: expat/lib/ascii.h
+Copyright: 1999-2000 Thai Open Source Software Center Ltd
+ 2000 Clark Cooper <coopercc@users.sourceforge.net>
+ 2002 Fred L. Drake, Jr. <fdrake@users.sourceforge.net>
+ 2007 Karl Waclawek <karl@waclawek.net>
+ 2017-2026 Sebastian Pipping <sebastian@pipping.org>
+License: MIT
+
+Files: expat/lib/asciitab.h
+ expat/lib/iasciitab.h
+ expat/lib/utf8tab.h
+Copyright: 1997-2000 Thai Open Source Software Center Ltd
+ 2000 Clark Cooper <coopercc@users.sourceforge.net>
+ 2002 Fred L. Drake, Jr. <fdrake@users.sourceforge.net>
+ 2017 Sebastian Pipping <sebastian@pipping.org>
+License: MIT
+
+Files: expat/lib/entities.h
+ expat/lib/hash_table.h
+ expat/lib/random_arc4random.h
+ expat/lib/random_arc4random_buf.h
+ expat/lib/random_getentropy.h
+ expat/lib/xcs.h
+Copyright: 2026 Sebastian Pipping <sebastian@pipping.org>
+License: MIT
+
+Files: expat/lib/expat.h
+Copyright: 1997-2000 Thai Open Source Software Center Ltd
+ 2000 Clark Cooper <coopercc@users.sourceforge.net>
+ 2000-2005 Fred L. Drake, Jr. <fdrake@users.sourceforge.net>
+ 2001-2002 Greg Stein <gstein@users.sourceforge.net>
+ 2002-2016 Karl Waclawek <karl@waclawek.net>
+ 2016-2026 Sebastian Pipping <sebastian@pipping.org>
+ 2016 Cristian Rodríguez <crrodriguez@opensuse.org>
+ 2016 Thomas Beutlich <tc@tbeu.de>
+ 2017 Rhodri James <rhodri@wildebeest.org.uk>
+ 2022 Thijs Schreijer <thijs@thijsschreijer.nl>
+ 2023 Hanno Böck <hanno@gentoo.org>
+ 2023 Sony Corporation / Snild Dolkow <snild@sony.com>
+ 2024 Taichi Haradaguchi <20001722@ymail.ne.jp>
+ 2025 Matthew Fernandez <matthew.fernandez@gmail.com>
+ 2026 Braian Plaku <braianplaku@gmail.com>
+ 2026 Xisco Fauli <xiscofauli@libreoffice.org>
+License: MIT
+
+Files: expat/lib/expat_external.h
+Copyright: 1997-2000 Thai Open Source Software Center Ltd
+ 2000 Clark Cooper <coopercc@users.sourceforge.net>
+ 2000-2004 Fred L. Drake, Jr. <fdrake@users.sourceforge.net>
+ 2001-2002 Greg Stein <gstein@users.sourceforge.net>
+ 2002-2006 Karl Waclawek <karl@waclawek.net>
+ 2016 Cristian Rodríguez <crrodriguez@opensuse.org>
+ 2016-2026 Sebastian Pipping <sebastian@pipping.org>
+ 2017 Rhodri James <rhodri@wildebeest.org.uk>
+ 2018 Yury Gribov <tetra2005@gmail.com>
+ 2026 Matthew Fernandez <matthew.fernandez@gmail.com>
+ 2026 Braian Plaku <braianplaku@gmail.com>
+License: MIT
+
+Files: expat/lib/fallthrough.h
+Copyright: 2026 Nick Begg <nick@stunttruck.net>
+License: MIT
+
+Files: expat/lib/internal.h
+Copyright: 2002-2003 Fred L. Drake, Jr. <fdrake@users.sourceforge.net>
+ 2002-2006 Karl Waclawek <karl@waclawek.net>
+ 2003 Greg Stein <gstein@users.sourceforge.net>
+ 2016-2026 Sebastian Pipping <sebastian@pipping.org>
+ 2018 Yury Gribov <tetra2005@gmail.com>
+ 2019 David Loffredo <loffredo@steptools.com>
+ 2023-2024 Sony Corporation / Snild Dolkow <snild@sony.com>
+ 2024 Taichi Haradaguchi <20001722@ymail.ne.jp>
+ 2026 Matthew Wozniczka <mattheww@simba.com>
+ 2026 Braian Plaku <braianplaku@gmail.com>
+ 2026 Florian Schmaus <florian.schmaus@codasip.com>
+ 2026 Brooks Davis <brooks@one-eyed-alien.net>
+License: MIT
+
+Files: expat/lib/latin1tab.h
+Copyright: 1997-2000 Thai Open Source Software Center Ltd
+ 2000 Clark Cooper <coopercc@users.sourceforge.net>
+ 2002 Fred L. Drake, Jr. <fdrake@users.sourceforge.net>
+ 2017-2026 Sebastian Pipping <sebastian@pipping.org>
+License: MIT
+
+Files: expat/lib/memory_sanitizer.h
+Copyright: 2026 Matthew Fernandez <matthew.fernandez@gmail.com>
+License: MIT
+
+Files: expat/lib/nametab.h
+Copyright: 2000 Clark Cooper <coopercc@users.sourceforge.net>
+ 2017-2026 Sebastian Pipping <sebastian@pipping.org>
+License: MIT
+
+Files: expat/lib/random_arc4random.c
+Copyright: 2017-2026 Sebastian Pipping <sebastian@pipping.org>
+ 2026 Matthew Fernandez <matthew.fernandez@gmail.com>
+License: MIT
+
+Files: expat/lib/random_arc4random_buf.c
+ expat/lib/random_getentropy.c
+Copyright: 2026 Sebastian Pipping <sebastian@pipping.org>
+ 2026 Matthew Fernandez <matthew.fernandez@gmail.com>
+License: MIT
+
+Files: expat/lib/siphash.h
+Copyright: Authors of siphash.h
+License: CC0-1.0
+
+Files: expat/lib/xcs.c
+Copyright: 2022-2026 Sebastian Pipping <sebastian@pipping.org>
+License: MIT
+
+Files: expat/lib/xmlparse.c
+Copyright: 1997-2000 Thai Open Source Software Center Ltd
+ 2000 Clark Cooper <coopercc@users.sourceforge.net>
+ 2000-2006 Fred L. Drake, Jr. <fdrake@users.sourceforge.net>
+ 2001-2002 Greg Stein <gstein@users.sourceforge.net>
+ 2002-2016 Karl Waclawek <karl@waclawek.net>
+ 2005-2009 Steven Solie <steven@solie.ca>
+ 2016 Eric Rahm <erahm@mozilla.com>
+ 2016-2026 Sebastian Pipping <sebastian@pipping.org>
+ 2016 Gaurav <g.gupta@samsung.com>
+ 2016 Thomas Beutlich <tc@tbeu.de>
+ 2016 Gustavo Grieco <gustavo.grieco@imag.fr>
+ 2016 Pascal Cuoq <cuoq@trust-in-soft.com>
+ 2016 Ed Schouten <ed@nuxi.nl>
+ 2017-2022 Rhodri James <rhodri@wildebeest.org.uk>
+ 2017 Václav Slavík <vaclav@slavik.io>
+ 2017 Viktor Szakats <commit@vsz.me>
+ 2017 Chanho Park <chanho61.park@samsung.com>
+ 2017 Rolf Eike Beer <eike@sf-mail.de>
+ 2017 Hans Wennborg <hans@chromium.org>
+ 2018 Anton Maklakov <antmak.pub@gmail.com>
+ 2018 Benjamin Peterson <benjamin@python.org>
+ 2018 Marco Maggi <marco.maggi-ipsu@poste.it>
+ 2018 Mariusz Zaborski <oshogbo@vexillium.org>
+ 2019 David Loffredo <loffredo@steptools.com>
+ 2019-2020 Ben Wagner <bungeman@chromium.org>
+ 2019 Vadim Zeitlin <vadim@zeitlins.org>
+ 2021 Donghee Na <donghee.na@python.org>
+ 2022 Samanta Navarro <ferivoz@riseup.net>
+ 2022 Jeffrey Walton <noloader@gmail.com>
+ 2022 Jann Horn <jannh@google.com>
+ 2022 Sean McBride <sean@rogue-research.com>
+ 2023 Owain Davies <owaind@bath.edu>
+ 2023-2024 Sony Corporation / Snild Dolkow <snild@sony.com>
+ 2024-2025 Berkay Eren Ürün <berkay.ueruen@siemens.com>
+ 2024 Hanno Böck <hanno@gentoo.org>
+ 2025-2026 Matthew Fernandez <matthew.fernandez@gmail.com>
+ 2025 Atrem Borovik <polzovatellllk@gmail.com>
+ 2025 Alfonso Gregory <gfunni234@gmail.com>
+ 2026 Rosen Penev <rosenp@gmail.com>
+ 2026 Francesco Bertolaccini
+ 2026 Christian Ng <christianrng@berkeley.edu>
+ 2026 Nick Begg <nick@stunttruck.net>
+ 2026 Kartik Kenchi <netliomax25@gmail.com>
+ 2026 Haris Hussain <hextheshadow0x@gmail.com>
+ 2026 Evgeny Kotkov <kotkov@apache.org>
+ 2026 Darren Carreras <carrerasdarren@gmail.com>
+ 2026 Alberto Maschietto <albertomaschietto9@gmail.com>
+ 2026 Zeyou Liu <zeyouliu@tencent.com>
+ 2026 Stan Ulbrych <stan@python.org>
+ 2026 Braian Plaku <braianplaku@gmail.com>
+ 2026 Filippo Tedeschi <filippotedeschi98@gmail.com>
+ 2026 Junki Lee <junkilee80@gmail.com>
+ 2026 Shani Yosef <shani.yosef@echo.ai>
+ 2026 Pu Cheng <geekshampoo@qq.com>
+License: MIT
+
+Files: expat/lib/xmlrole.c
+Copyright: 1997-2000 Thai Open Source Software Center Ltd
+ 2000 Clark Cooper <coopercc@users.sourceforge.net>
+ 2002 Greg Stein <gstein@users.sourceforge.net>
+ 2002-2006 Karl Waclawek <karl@waclawek.net>
+ 2002-2003 Fred L. Drake, Jr. <fdrake@users.sourceforge.net>
+ 2005-2009 Steven Solie <steven@solie.ca>
+ 2016-2026 Sebastian Pipping <sebastian@pipping.org>
+ 2017 Rhodri James <rhodri@wildebeest.org.uk>
+ 2019 David Loffredo <loffredo@steptools.com>
+ 2021 Donghee Na <donghee.na@python.org>
+ 2025 Alfonso Gregory <gfunni234@gmail.com>
+License: MIT
+
+Files: expat/lib/xmlrole.h
+Copyright: 1997-2000 Thai Open Source Software Center Ltd
+ 2000 Clark Cooper <coopercc@users.sourceforge.net>
+ 2002 Karl Waclawek <karl@waclawek.net>
+ 2002 Fred L. Drake, Jr. <fdrake@users.sourceforge.net>
+ 2017-2026 Sebastian Pipping <sebastian@pipping.org>
+License: MIT
+
+Files: expat/lib/xmltok.c
+Copyright: 1997-2000 Thai Open Source Software Center Ltd
+ 2000 Clark Cooper <coopercc@users.sourceforge.net>
+ 2001-2003 Fred L. Drake, Jr. <fdrake@users.sourceforge.net>
+ 2002 Greg Stein <gstein@users.sourceforge.net>
+ 2002-2016 Karl Waclawek <karl@waclawek.net>
+ 2005-2009 Steven Solie <steven@solie.ca>
+ 2016-2026 Sebastian Pipping <sebastian@pipping.org>
+ 2016 Pascal Cuoq <cuoq@trust-in-soft.com>
+ 2016 Don Lewis <truckman@apache.org>
+ 2017 Rhodri James <rhodri@wildebeest.org.uk>
+ 2017 Alexander Bluhm <alexander.bluhm@gmx.net>
+ 2017 Benbuck Nason <bnason@netflix.com>
+ 2017 José Gutiérrez de la Concha <jose@zeroc.com>
+ 2019 David Loffredo <loffredo@steptools.com>
+ 2021 Donghee Na <donghee.na@python.org>
+ 2022 Martin Ettl <ettl.martin78@googlemail.com>
+ 2022 Sean McBride <sean@rogue-research.com>
+ 2023 Hanno Böck <hanno@gentoo.org>
+ 2025 Alfonso Gregory <gfunni234@gmail.com>
+ 2026 Nick Begg <nick@stunttruck.net>
+ 2026 Kartik Kenchi <netliomax25@gmail.com>
+ 2026 Afonso Januário <afonso-januario@hotmail.com>
+License: MIT
+
+Files: expat/lib/xmltok.h
+Copyright: 1997-2000 Thai Open Source Software Center Ltd
+ 2000 Clark Cooper <coopercc@users.sourceforge.net>
+ 2002 Fred L. Drake, Jr. <fdrake@users.sourceforge.net>
+ 2002-2005 Karl Waclawek <karl@waclawek.net>
+ 2016-2026 Sebastian Pipping <sebastian@pipping.org>
+ 2017 Rhodri James <rhodri@wildebeest.org.uk>
+License: MIT
+
+Files: expat/lib/xmltok_impl.c
+Copyright: 1997-2000 Thai Open Source Software Center Ltd
+ 2000 Clark Cooper <coopercc@users.sourceforge.net>
+ 2002 Fred L. Drake, Jr. <fdrake@users.sourceforge.net>
+ 2002-2016 Karl Waclawek <karl@waclawek.net>
+ 2016-2026 Sebastian Pipping <sebastian@pipping.org>
+ 2017 Rhodri James <rhodri@wildebeest.org.uk>
+ 2018 Benjamin Peterson <benjamin@python.org>
+ 2018 Anton Maklakov <antmak.pub@gmail.com>
+ 2019 David Loffredo <loffredo@steptools.com>
+ 2020 Boris Kolpackov <boris@codesynthesis.com>
+ 2022 Martin Ettl <ettl.martin78@googlemail.com>
+ 2026 Nick Begg <nick@stunttruck.net>
+ 2026 Kartik Kenchi <netliomax25@gmail.com>
+License: MIT
+
+Files: expat/lib/xmltok_impl.h
+Copyright: 1997-2000 Thai Open Source Software Center Ltd
+ 2000 Clark Cooper <coopercc@users.sourceforge.net>
+ 2017-2019 Sebastian Pipping <sebastian@pipping.org>
+License: MIT
+
+Files: expat/lib/xmltok_ns.c
+Copyright: 1997-2000 Thai Open Source Software Center Ltd
+ 2000 Clark Cooper <coopercc@users.sourceforge.net>
+ 2002 Greg Stein <gstein@users.sourceforge.net>
+ 2002 Fred L. Drake, Jr. <fdrake@users.sourceforge.net>
+ 2002-2006 Karl Waclawek <karl@waclawek.net>
+ 2017-2026 Sebastian Pipping <sebastian@pipping.org>
+ 2025 Alfonso Gregory <gfunni234@gmail.com>
+License: MIT
+
+Files: expat/xmlwf/codepage.c
+Copyright: 1997-2000 Thai Open Source Software Center Ltd
+ 2000 Clark Cooper <coopercc@users.sourceforge.net>
+ 2002 Fred L. Drake, Jr. <fdrake@users.sourceforge.net>
+ 2005-2006 Karl Waclawek <karl@waclawek.net>
+ 2016-2019 Sebastian Pipping <sebastian@pipping.org>
+ 2019 David Loffredo <loffredo@steptools.com>
+License: MIT
+
+Files: expat/xmlwf/codepage.h
+Copyright: 1997-2000 Thai Open Source Software Center Ltd
+ 2000 Clark Cooper <coopercc@users.sourceforge.net>
+ 2002 Fred L. Drake, Jr. <fdrake@users.sourceforge.net>
+ 2016-2017 Sebastian Pipping <sebastian@pipping.org>
+License: MIT
+
+Files: expat/xmlwf/filemap.h
+Copyright: 1997-2000 Thai Open Source Software Center Ltd
+ 2000 Clark Cooper <coopercc@users.sourceforge.net>
+ 2002 Fred L. Drake, Jr. <fdrake@users.sourceforge.net>
+ 2016-2026 Sebastian Pipping <sebastian@pipping.org>
+ 2026 Matthew Fernandez <matthew.fernandez@gmail.com>
+License: MIT
+
+Files: expat/xmlwf/readfilemap.c
+Copyright: 1997-2000 Thai Open Source Software Center Ltd
+ 2000 Clark Cooper <coopercc@users.sourceforge.net>
+ 2001-2004 Fred L. Drake, Jr. <fdrake@users.sourceforge.net>
+ 2002-2009 Karl Waclawek <karl@waclawek.net>
+ 2016-2026 Sebastian Pipping <sebastian@pipping.org>
+ 2017 Rhodri James <rhodri@wildebeest.org.uk>
+ 2017 Franek Korta <fkorta@gmail.com>
+ 2022 Sean McBride <sean@rogue-research.com>
+ 2025 Hanno Böck <hanno@gentoo.org>
+License: MIT
+
+Files: expat/xmlwf/xmlfile.c
+Copyright: 1997-2000 Thai Open Source Software Center Ltd
+ 2000 Clark Cooper <coopercc@users.sourceforge.net>
+ 2002-2003 Fred L. Drake, Jr. <fdrake@users.sourceforge.net>
+ 2004-2006 Karl Waclawek <karl@waclawek.net>
+ 2005-2007 Steven Solie <steven@solie.ca>
+ 2016-2026 Sebastian Pipping <sebastian@pipping.org>
+ 2017 Rhodri James <rhodri@wildebeest.org.uk>
+ 2019 David Loffredo <loffredo@steptools.com>
+ 2021 Donghee Na <donghee.na@python.org>
+ 2024 Hanno Böck <hanno@gentoo.org>
+ 2025 Alfonso Gregory <gfunni234@gmail.com>
+ 2026 Matthew Fernandez <matthew.fernandez@gmail.com>
+ 2026 Kartik Kenchi <netliomax25@gmail.com>
+License: MIT
+
+Files: expat/xmlwf/xmlfile.h
+Copyright: 1997-2000 Thai Open Source Software Center Ltd
+ 2000 Clark Cooper <coopercc@users.sourceforge.net>
+ 2002 Fred L. Drake, Jr. <fdrake@users.sourceforge.net>
+ 2005 Karl Waclawek <karl@waclawek.net>
+ 2016-2026 Sebastian Pipping <sebastian@pipping.org>
+License: MIT
+
+Files: expat/xmlwf/xmltchar.h
+Copyright: 1997-2000 Thai Open Source Software Center Ltd
+ 2016-2026 Sebastian Pipping <sebastian@pipping.org>
+ 2017 Rhodri James <rhodri@wildebeest.org.uk>
+License: MIT
+
+Files: expat/xmlwf/xmlwf.c
+Copyright: 1997-2000 Thai Open Source Software Center Ltd
+ 2000 Clark Cooper <coopercc@users.sourceforge.net>
+ 2001-2003 Fred L. Drake, Jr. <fdrake@users.sourceforge.net>
+ 2004-2009 Karl Waclawek <karl@waclawek.net>
+ 2005-2007 Steven Solie <steven@solie.ca>
+ 2016-2026 Sebastian Pipping <sebastian@pipping.org>
+ 2017 Rhodri James <rhodri@wildebeest.org.uk>
+ 2019 David Loffredo <loffredo@steptools.com>
+ 2020 Joe Orton <jorton@redhat.com>
+ 2020 Kleber Tarcísio <klebertarcisio@yahoo.com.br>
+ 2021 Tim Bray <tbray@textuality.com>
+ 2022 Martin Ettl <ettl.martin78@googlemail.com>
+ 2022 Sean McBride <sean@rogue-research.com>
+ 2025 Alfonso Gregory <gfunni234@gmail.com>
+ 2026 Matthew Fernandez <matthew.fernandez@gmail.com>
+ 2026 Nick Begg <nick@stunttruck.net>
+ 2026 Kartik Kenchi <netliomax25@gmail.com>
+ 2026 Huang Wenbin <huangwenbin@kylinos.cn>
+License: MIT
+
+Files: debian/*
+Copyright: 2026 The Blueberry Pie OS Authors
+License: BSD-2-Clause
+
+Files: debian/build/obj/CMakeFiles/Export/55245c13fc439c4349327d10ece83bac/expat-minsizerel.cmake
+ debian/build/obj/CMakeFiles/Export/55245c13fc439c4349327d10ece83bac/expat.cmake
+ expat/CMakeLists.txt
+Copyright: 2010 Patrick Spendrin <ps_ml@gmx.de>
+ 2012 Karl Waclawek <karl@waclawek.net>
+ 2016-2026 Sebastian Pipping <sebastian@pipping.org>
+ 2016 Sergei Nikulov <sergey.nikulov@gmail.com>
+ 2016 Björn Lindahl <bjorn.lindahl@foi.se>
+ 2016 Tobias Taschner <github@tc84.de>
+ 2016 Ben Boeckel <ben.boeckel@kitware.com>
+ 2017-2022 Rhodri James <rhodri@wildebeest.org.uk>
+ 2017 Rolf Eike Beer <eike@sf-mail.de>
+ 2017 Stephen Groat <stephen@groat.us>
+ 2017 Franek Korta <fkorta@gmail.com>
+ 2018 pedro-vicente <pedro.vicente@space-research.org>
+ 2018 Frank Rast <frank.rast@gefeg.com>
+ 2018 userwithuid <userwithuid@gmail.com>
+ 2018 Yury Gribov <tetra2005@gmail.com>
+ 2019 Kishore Kunche <kishore.kunche@intel.com>
+ 2019 xantares <xantares09@hotmail.com>
+ 2019 Mohammed Khajapasha <mohammed.khajapasha@intel.com>
+ 2019 David Loffredo <loffredo@steptools.com>
+ 2019 Bhargava Shastry <bhargava.shastry@ethereum.org>
+ 2020 Maciej Sroczyński <macieksroczynski@poczta.fm>
+ 2020 Gulliver <gulliver@traumkristalle.net>
+ 2020 Thomas Beutlich <tc@tbeu.de>
+ 2021 Alex Richardson <Alexander.Richardson@cl.cam.ac.uk>
+ 2022 Johnny Jazeix <jazeix@gmail.com>
+ 2022 Mark Brand <markbrand@google.com>
+ 2022 David Faure <david.faure@kdab.com>
+ 2025 Alfonso Gregory <gfunni234@gmail.com>
+ 2026 Rosen Penev <rosenp@gmail.com>
+ 2026 Gordon Messmer <gordon.messmer@gmail.com>
+ 2026 Nick Begg <nick@stunttruck.net>
+License: LicenseRef-BSD-3-Clause-COPYING-CMAKE-SCRIPTS
+
+Files: debian/build/obj/MinSizeRel/expat.pc
+ debian/build/obj/changelog
+ debian/build/obj/expat_config.h
+Copyright: 1998-2000 Thai Open Source Software Center Ltd and Clark Cooper
+ 2001-2025 Expat maintainers
+License: MIT
+
+Files: debian/build/obj/cmake/expat-config.cmake
+Copyright: 2000-2025 Kitware, Inc. and Contributors
+ 2019 Expat development team
+License: BSD-3-Clause and MIT
+
+Files: debian/build/obj/cmake/expat-config-version.cmake
+Copyright: 2000-2025 Kitware, Inc. and Contributors
+ 2010 Patrick Spendrin <ps_ml@gmx.de>
+ 2012 Karl Waclawek <karl@waclawek.net>
+ 2016-2026 Sebastian Pipping <sebastian@pipping.org>
+ 2016 Sergei Nikulov <sergey.nikulov@gmail.com>
+ 2016 Björn Lindahl <bjorn.lindahl@foi.se>
+ 2016 Tobias Taschner <github@tc84.de>
+ 2016 Ben Boeckel <ben.boeckel@kitware.com>
+ 2017-2022 Rhodri James <rhodri@wildebeest.org.uk>
+ 2017 Rolf Eike Beer <eike@sf-mail.de>
+ 2017 Stephen Groat <stephen@groat.us>
+ 2017 Franek Korta <fkorta@gmail.com>
+ 2018 pedro-vicente <pedro.vicente@space-research.org>
+ 2018 Frank Rast <frank.rast@gefeg.com>
+ 2018 userwithuid <userwithuid@gmail.com>
+ 2018 Yury Gribov <tetra2005@gmail.com>
+ 2019 Kishore Kunche <kishore.kunche@intel.com>
+ 2019 xantares <xantares09@hotmail.com>
+ 2019 Mohammed Khajapasha <mohammed.khajapasha@intel.com>
+ 2019 David Loffredo <loffredo@steptools.com>
+ 2019 Bhargava Shastry <bhargava.shastry@ethereum.org>
+ 2020 Maciej Sroczyński <macieksroczynski@poczta.fm>
+ 2020 Gulliver <gulliver@traumkristalle.net>
+ 2020 Thomas Beutlich <tc@tbeu.de>
+ 2021 Alex Richardson <Alexander.Richardson@cl.cam.ac.uk>
+ 2022 Johnny Jazeix <jazeix@gmail.com>
+ 2022 Mark Brand <markbrand@google.com>
+ 2022 David Faure <david.faure@kdab.com>
+ 2025 Alfonso Gregory <gfunni234@gmail.com>
+ 2026 Rosen Penev <rosenp@gmail.com>
+ 2026 Gordon Messmer <gordon.messmer@gmail.com>
+ 2026 Nick Begg <nick@stunttruck.net>
+License: BSD-3-Clause and LicenseRef-BSD-3-Clause-COPYING-CMAKE-SCRIPTS
+
+License: MIT
+ Permission is hereby granted, free of charge, to any person obtaining
+ a copy of this software and associated documentation files (the
+ "Software"), to deal in the Software without restriction, including
+ without limitation the rights to use, copy, modify, merge, publish,
+ distribute, sublicense, and/or sell copies of the Software, and to
+ permit persons to whom the Software is furnished to do so, subject to
+ the following conditions:
+ .
+ The above copyright notice and this permission notice shall be included
+ in all copies or substantial portions of the Software.
+ .
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+ EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+ MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+ IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+ CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+License: CC0-1.0
+ Creative Commons Legal Code
+ .
+ CC0 1.0 Universal
+ .
+     CREATIVE COMMONS CORPORATION IS NOT A LAW FIRM AND DOES NOT PROVIDE
+     LEGAL SERVICES. DISTRIBUTION OF THIS DOCUMENT DOES NOT CREATE AN
+     ATTORNEY-CLIENT RELATIONSHIP. CREATIVE COMMONS PROVIDES THIS
+     INFORMATION ON AN "AS-IS" BASIS. CREATIVE COMMONS MAKES NO WARRANTIES
+     REGARDING THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS
+     PROVIDED HEREUNDER, AND DISCLAIMS LIABILITY FOR DAMAGES RESULTING FROM
+     THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS PROVIDED
+     HEREUNDER.
+ .
+ Statement of Purpose
+ .
+ The laws of most jurisdictions throughout the world automatically confer
+ exclusive Copyright and Related Rights (defined below) upon the creator
+ and subsequent owner(s) (each and all, an "owner") of an original work of
+ authorship and/or a database (each, a "Work").
+ .
+ Certain owners wish to permanently relinquish those rights to a Work for
+ the purpose of contributing to a commons of creative, cultural and
+ scientific works ("Commons") that the public can reliably and without fear
+ of later claims of infringement build upon, modify, incorporate in other
+ works, reuse and redistribute as freely as possible in any form whatsoever
+ and for any purposes, including without limitation commercial purposes.
+ These owners may contribute to the Commons to promote the ideal of a free
+ culture and the further production of creative, cultural and scientific
+ works, or to gain reputation or greater distribution for their Work in
+ part through the use and efforts of others.
+ .
+ For these and/or other purposes and motivations, and without any
+ expectation of additional consideration or compensation, the person
+ associating CC0 with a Work (the "Affirmer"), to the extent that he or she
+ is an owner of Copyright and Related Rights in the Work, voluntarily
+ elects to apply CC0 to the Work and publicly distribute the Work under its
+ terms, with knowledge of his or her Copyright and Related Rights in the
+ Work and the meaning and intended legal effect of CC0 on those rights.
+ .
+ 1. Copyright and Related Rights. A Work made available under CC0 may be
+ protected by copyright and related or neighboring rights ("Copyright and
+ Related Rights"). Copyright and Related Rights include, but are not
+ limited to, the following:
+ .
+   i. the right to reproduce, adapt, distribute, perform, display,
+      communicate, and translate a Work;
+  ii. moral rights retained by the original author(s) and/or performer(s);
+ iii. publicity and privacy rights pertaining to a person's image or
+      likeness depicted in a Work;
+  iv. rights protecting against unfair competition in regards to a Work,
+      subject to the limitations in paragraph 4(a), below;
+   v. rights protecting the extraction, dissemination, use and reuse of data
+      in a Work;
+  vi. database rights (such as those arising under Directive 96/9/EC of the
+      European Parliament and of the Council of 11 March 1996 on the legal
+      protection of databases, and under any national implementation
+      thereof, including any amended or successor version of such
+      directive); and
+ vii. other similar, equivalent or corresponding rights throughout the
+      world based on applicable law or treaty, and any national
+      implementations thereof.
+ .
+ 2. Waiver. To the greatest extent permitted by, but not in contravention
+ of, applicable law, Affirmer hereby overtly, fully, permanently,
+ irrevocably and unconditionally waives, abandons, and surrenders all of
+ Affirmer's Copyright and Related Rights and associated claims and causes
+ of action, whether now known or unknown (including existing as well as
+ future claims and causes of action), in the Work (i) in all territories
+ worldwide, (ii) for the maximum duration provided by applicable law or
+ treaty (including future time extensions), (iii) in any current or future
+ medium and for any number of copies, and (iv) for any purpose whatsoever,
+ including without limitation commercial, advertising or promotional
+ purposes (the "Waiver"). Affirmer makes the Waiver for the benefit of each
+ member of the public at large and to the detriment of Affirmer's heirs and
+ successors, fully intending that such Waiver shall not be subject to
+ revocation, rescission, cancellation, termination, or any other legal or
+ equitable action to disrupt the quiet enjoyment of the Work by the public
+ as contemplated by Affirmer's express Statement of Purpose.
+ .
+ 3. Public License Fallback. Should any part of the Waiver for any reason
+ be judged legally invalid or ineffective under applicable law, then the
+ Waiver shall be preserved to the maximum extent permitted taking into
+ account Affirmer's express Statement of Purpose. In addition, to the
+ extent the Waiver is so judged Affirmer hereby grants to each affected
+ person a royalty-free, non transferable, non sublicensable, non exclusive,
+ irrevocable and unconditional license to exercise Affirmer's Copyright and
+ Related Rights in the Work (i) in all territories worldwide, (ii) for the
+ maximum duration provided by applicable law or treaty (including future
+ time extensions), (iii) in any current or future medium and for any number
+ of copies, and (iv) for any purpose whatsoever, including without
+ limitation commercial, advertising or promotional purposes (the
+ "License"). The License shall be deemed effective as of the date CC0 was
+ applied by Affirmer to the Work. Should any part of the License for any
+ reason be judged legally invalid or ineffective under applicable law, such
+ partial invalidity or ineffectiveness shall not invalidate the remainder
+ of the License, and in such case Affirmer hereby affirms that he or she
+ will not (i) exercise any of his or her remaining Copyright and Related
+ Rights in the Work or (ii) assert any associated claims and causes of
+ action with respect to the Work, in either case contrary to Affirmer's
+ express Statement of Purpose.
+ .
+ 4. Limitations and Disclaimers.
+ .
+  a. No trademark or patent rights held by Affirmer are waived, abandoned,
+     surrendered, licensed or otherwise affected by this document.
+  b. Affirmer offers the Work as-is and makes no representations or
+     warranties of any kind concerning the Work, express, implied,
+     statutory or otherwise, including without limitation warranties of
+     title, merchantability, fitness for a particular purpose, non
+     infringement, or the absence of latent or other defects, accuracy, or
+     the present or absence of errors, whether or not discoverable, all to
+     the greatest extent permissible under applicable law.
+  c. Affirmer disclaims responsibility for clearing rights of other persons
+     that may apply to the Work or any use thereof, including without
+     limitation any person's Copyright and Related Rights in the Work.
+     Further, Affirmer disclaims responsibility for obtaining any necessary
+     consents, permissions or other rights required for any use of the
+     Work.
+  d. Affirmer understands and acknowledges that Creative Commons is not a
+     party to this document and has no duty or obligation with respect to
+     this CC0 or use of the Work.
+
+License: LicenseRef-BSD-3-Clause-COPYING-CMAKE-SCRIPTS
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions
+ are met:
+ .
+ 1. Redistributions of source code must retain the copyright
+    notice, this list of conditions and the following disclaimer.
+ 2. Redistributions in binary form must reproduce the copyright
+    notice, this list of conditions and the following disclaimer in the
+    documentation and/or other materials provided with the distribution.
+ 3. The name of the author may not be used to endorse or promote products
+    derived from this software without specific prior written permission.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE AUTHOR ``AS IS'' AND ANY EXPRESS OR
+ IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES
+ OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.
+ IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY DIRECT, INDIRECT,
+ INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT
+ NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+ DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+ (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
+ THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+License: BSD-3-Clause
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions
+ are met:
+ .
+ * Redistributions of source code must retain the above copyright
+   notice, this list of conditions and the following disclaimer.
+ .
+ * Redistributions in binary form must reproduce the above copyright
+   notice, this list of conditions and the following disclaimer in the
+   documentation and/or other materials provided with the distribution.
+ .
+ * Neither the name of Kitware, Inc. nor the names of Contributors
+   may be used to endorse or promote products derived from this
+   software without specific prior written permission.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+ "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+ LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+ A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+ HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+ SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+ LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+ DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+ (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+License: BSD-2-Clause
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions are
+ met:
+ .
+ 1. Redistributions of source code must retain the above copyright
+ notice, this list of conditions and the following disclaimer.
+ .
+ 2. Redistributions in binary form must reproduce the above copyright
+ notice, this list of conditions and the following disclaimer in the
+ documentation and/or other materials provided with the distribution.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS
+ IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED
+ TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A
+ PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+ HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+ SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
+ TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+ PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+ LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+ NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
